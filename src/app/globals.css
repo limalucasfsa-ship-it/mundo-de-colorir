@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --color-cream: #FFFBF5;
+  --color-parchment: #FFF4DE;
+  --color-ink: #1C1917;
+  --color-slate-warm: #57534E;
+  --color-hairline: #EDE4D6;
+  --color-coral: #F26B5B;
+  --color-teal: #63B8A8;
+  --color-butter: #F4CB67;
+  --color-lilac: #B7A4D8;
+  --color-grape: #2E1F6B;
+}
+
+/* ---------- Base + sem rolagem horizontal ---------- */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 8.5rem;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #FFFBF5;
+  color: #1C1917;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  max-width: 100vw;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+}
+
+.font-display {
+  font-family: var(--font-fredoka), var(--font-jakarta), system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.font-brand {
+  font-family: var(--font-fredoka), var(--font-jakarta), system-ui, sans-serif;
+}
+
+/* ---------- Barra de rolagem estilizada ---------- */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF4DE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #F26B5B 0%, #F59E0B 50%, #63B8A8 100%);
+  border-radius: 999px;
+  border: 3px solid #FFF4DE;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #E2489A 0%, #F26B5B 50%, #F59E0B 100%);
+}
+
+::-webkit-scrollbar-corner {
+  background: #FFF4DE;
+}
+
+/* Firefox (navegadores sem ::-webkit-scrollbar) */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: #F26B5B #FFF4DE;
+    scrollbar-width: thin;
+  }
+}
+
+/* ---------- Animações (GSAP) ---------- */
+/* Escondidos até o GSAP animar; o script no <head> adiciona a classe .js. */
+.js [data-hero-item],
+.js [data-reveal],
+.js [data-card] {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .js [data-hero-item],
+  .js [data-reveal],
+  .js [data-card] {
+    visibility: visible;
+  }
+}
+
+/* ---------- Detalhes visuais ---------- */
+.paper-frame-shadow {
+  box-shadow:
+    0 2px 6px rgba(28, 25, 23, 0.04),
+    0 14px 30px -12px rgba(28, 25, 23, 0.12);
+}
+
+.paper-frame-shadow-hover {
+  box-shadow:
+    0 4px 10px rgba(28, 25, 23, 0.06),
+    0 22px 40px -14px rgba(28, 25, 23, 0.18);
+}
+
+.hero-wash {
+  background-color: #FFF4DE;
+}
+
+.highlight-marker {
+  background-image: linear-gradient(transparent 58%, rgba(244, 203, 103, 0.75) 58%, rgba(244, 203, 103, 0.75) 92%, transparent 92%);
+  padding: 0 0.15em;
+}
