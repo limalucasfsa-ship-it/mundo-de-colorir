@@ -3,6 +3,10 @@
 Loja de pacotes de desenhos para colorir em PDF. Site 100% estático (Next.js),
 sem banco de dados: a compra acontece no checkout da **Cakto**.
 
+## Autor
+
+**Lucas Lima**
+
 ## Configurar produtos e links da Cakto
 
 Tudo fica em um único arquivo: [`src/data/catalog.ts`](src/data/catalog.ts).
