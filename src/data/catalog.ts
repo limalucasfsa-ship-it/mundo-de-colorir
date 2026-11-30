@@ -206,7 +206,7 @@ const singleProducts: Product[] = [
     categorySlug: "mandalas-e-natureza",
     priceCents: 1290,
     originalPriceCents: null,
-    caktoUrl: "",
+    caktoUrl: "https://pay.cakto.com.br/fcwkbcz_1393522",
     ...img("mandalas-e-flores"),
     galleryImages: [],
     pageCount: 20,
