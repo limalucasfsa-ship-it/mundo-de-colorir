@@ -155,7 +155,7 @@ const singleProducts: Product[] = [
     categorySlug: "dinossauros",
     priceCents: 1290,
     originalPriceCents: null,
-    caktoUrl: "",
+    caktoUrl: "https://pay.cakto.com.br/tzahoeg_1393625",
     ...img("festa-dos-dinossauros"),
     galleryImages: [],
     pageCount: 20,
