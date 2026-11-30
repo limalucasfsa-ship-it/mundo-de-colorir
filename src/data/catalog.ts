@@ -204,7 +204,7 @@ const singleProducts: Product[] = [
     description:
       "Mandalas florais com formas simples e simétricas, pensadas para crianças maiores e para colorir em família. Um momento calmo para desacelerar e brincar com as cores.",
     categorySlug: "mandalas-e-natureza",
-    priceCents: 1290,
+    priceCents: 1499,
     originalPriceCents: null,
     caktoUrl: "https://pay.cakto.com.br/fcwkbcz_1393522",
     ...img("mandalas-e-flores"),
