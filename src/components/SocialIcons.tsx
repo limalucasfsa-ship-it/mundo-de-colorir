@@ -62,7 +62,6 @@ interface SocialLinksProps {
 export function SocialLinks({ size = 36, className = "" }: SocialLinksProps) {
   const items = [
     { name: "Instagram", url: store.instagramUrl, Icon: InstagramIcon },
-    { name: "TikTok", url: store.tiktokUrl, Icon: TikTokIcon },
   ];
 
   return (
