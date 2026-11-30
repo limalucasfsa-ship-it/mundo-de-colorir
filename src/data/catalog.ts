@@ -138,7 +138,7 @@ const singleProducts: Product[] = [
     categorySlug: "princesas-e-principes",
     priceCents: 1290,
     originalPriceCents: null,
-    caktoUrl: "",
+    caktoUrl: "https://pay.cakto.com.br/38pkicz_1393652",
     ...img("princesas-e-castelos"),
     galleryImages: [],
     pageCount: 20,
