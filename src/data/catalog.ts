@@ -189,7 +189,7 @@ const singleProducts: Product[] = [
     categorySlug: "mandalas-e-natureza",
     priceCents: 1290,
     originalPriceCents: null,
-    caktoUrl: "",
+    caktoUrl: "https://pay.cakto.com.br/77x35vh_1393554",
     ...img("jardim-tropical"),
     galleryImages: [],
     pageCount: 20,
