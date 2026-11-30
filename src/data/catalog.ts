@@ -87,7 +87,7 @@ const singleProducts: Product[] = [
     categorySlug: "animais",
     priceCents: 1290,
     originalPriceCents: null,
-    caktoUrl: "",
+    caktoUrl: "https://pay.cakto.com.br/at8df9o_1393330",
     ...img("bichinhos-da-floresta"),
     galleryImages: [],
     pageCount: 20,
