@@ -172,7 +172,7 @@ const singleProducts: Product[] = [
     categorySlug: "espaco-e-aventuras",
     priceCents: 1290,
     originalPriceCents: null,
-    caktoUrl: "",
+    caktoUrl: "https://pay.cakto.com.br/3ccd832_1393610",
     ...img("pequeno-astronauta"),
     galleryImages: [],
     pageCount: 20,
