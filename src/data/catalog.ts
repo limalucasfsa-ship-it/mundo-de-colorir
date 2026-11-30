@@ -29,7 +29,7 @@ export const store = {
   /** E-mail de suporte exibido no rodapé e nas dúvidas. Deixe vazio para ocultar. */
   supportEmail: "",
   /** Redes sociais: cole os links completos. Enquanto vazios, o ícone aparece sem link. */
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/mundo_de_colorirfsa/",
   tiktokUrl: "",
 };
 
