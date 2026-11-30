@@ -104,7 +104,7 @@ const singleProducts: Product[] = [
     categorySlug: "animais",
     priceCents: 1290,
     originalPriceCents: null,
-    caktoUrl: "",
+    caktoUrl: "https://pay.cakto.com.br/sbp3a22_1393669",
     ...img("pets-fofinhos"),
     galleryImages: [],
     pageCount: 20,
