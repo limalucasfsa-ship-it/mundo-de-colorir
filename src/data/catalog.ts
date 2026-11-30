@@ -225,9 +225,9 @@ const bundle: Product = {
   description:
     "Leve todas as coleções de uma vez: animais, pets, fundo do mar, princesas e castelos, dinossauros, espaço, jardim tropical e mandalas. Um material digital completo, pronto para baixar e imprimir sempre que bater vontade de colorir.",
   categorySlug: "pacotes",
-  priceCents: 2990,
+  priceCents: 4990,
   originalPriceCents: bundleSum,
-  caktoUrl: "",
+  caktoUrl: "https://pay.cakto.com.br/3fk476j_1393688",
   coverImage: "/images/hero-criancas-colorindo-800w.jpg",
   coverImageLarge: "/images/hero-criancas-colorindo-1448w.jpg",
   galleryImages: singleProducts.map((p) => p.coverImageLarge),
